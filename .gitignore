@@ -1,0 +1,4 @@
+node_modules/
+.crush/
+.cursor/
+AGENTS.md/

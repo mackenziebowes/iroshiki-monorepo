@@ -1,0 +1,61 @@
+:root {
+	--color-linen-50: #ffffff;
+	--color-linen-100: #ebe8de;
+	--color-linen-200: #d7d4ca;
+	--color-linen-300: #c3c0b7;
+	--color-linen-400: #afaca3;
+	--color-linen-500: #9b988f;
+	--color-linen-600: #87847b;
+	--color-linen-700: #737068;
+	--color-linen-800: #5f5c54;
+	--color-linen-900: #4b4840;
+	--color-linen-950: #37342d;
+
+	--color-dark-slate-50: #e6ffff;
+	--color-dark-slate-100: #cde5e6;
+	--color-dark-slate-200: #b4cccc;
+	--color-dark-slate-300: #9bb2b3;
+	--color-dark-slate-400: #82999a;
+	--color-dark-slate-500: #697f81;
+	--color-dark-slate-600: #4f6667;
+	--color-dark-slate-700: #364c4e;
+	--color-dark-slate-800: #233638;
+	--color-dark-slate-900: #122022;
+	--color-dark-slate-950: #000b0d;
+
+	--color-charcoal-blue-50: #c8e3f2;
+	--color-charcoal-blue-100: #b3cddc;
+	--color-charcoal-blue-200: #9eb7c5;
+	--color-charcoal-blue-300: #89a2af;
+	--color-charcoal-blue-400: #748c99;
+	--color-charcoal-blue-500: #5f7683;
+	--color-charcoal-blue-600: #4a606d;
+	--color-charcoal-blue-700: #344b57;
+	--color-charcoal-blue-800: #213540;
+	--color-charcoal-blue-900: #101e28;
+	--color-charcoal-blue-950: #000711;
+
+	--color-mocha-50: #c6bdb3;
+	--color-mocha-100: #b4aca2;
+	--color-mocha-200: #a29a90;
+	--color-mocha-300: #90887f;
+	--color-mocha-400: #7e776e;
+	--color-mocha-500: #6d655c;
+	--color-mocha-600: #5b534b;
+	--color-mocha-700: #494139;
+	--color-mocha-800: #373028;
+	--color-mocha-900: #1f1a14;
+	--color-mocha-950: #070301;
+
+	--color-mahogany-50: #b27277;
+	--color-mahogany-100: #a6676c;
+	--color-mahogany-200: #995c61;
+	--color-mahogany-300: #8c5056;
+	--color-mahogany-400: #80454c;
+	--color-mahogany-500: #733941;
+	--color-mahogany-600: #672e36;
+	--color-mahogany-700: #5a232b;
+	--color-mahogany-800: #4e1720;
+	--color-mahogany-900: #410c16;
+	--color-mahogany-950: #0f0000;
+};
